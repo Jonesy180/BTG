@@ -1,3 +1,3 @@
-BTG! v0.0.3 — The Cockup Arms
+BTG! v0.0.4 — The Full English Inquisition
 
-Overlay all files and art/ into the existing repository. Published fictional register includes 226 characters and 77 directory records; private family briefs and source records excluded. Town map schematic, not final. Notes storage and backups unchanged. Phone update/offline testing pending.
+Overlay into existing repository. 226 characters, 77 directory entries, 10 approved characters and 2 completed businesses. Private source database excluded. Existing storage and backups unchanged. Phone test pending.
