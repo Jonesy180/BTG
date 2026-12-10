@@ -1,2 +1,2 @@
-BTG! v0.0.7 — Paws, Claws & Oh Laws
-Extract into existing repository and commit/push. Map placements are schematic; all previous artwork and local storage key preserved.
+BTG! v0.0.8 — Living Town Map V2
+Extract into C:\BTG\BTG and replace existing files. Existing artwork and catalogue preserved. Private plot register not included.
