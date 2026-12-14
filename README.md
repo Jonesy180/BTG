@@ -1,2 +1,2 @@
-BTG! v0.0.20 — Eventually, Probably
-Extract into C:\BTG\BTG and replace existing files. Building 017 appears at map pin 18. Includes the bus depot, dispatch office and Gordon “The Goose” Gosling.
+BTG! v0.0.21 — The Nickname Update
+Extract into C:\BTG\BTG and replace existing files. Search by name or nickname in the Character Bible and Master Database. Try The Count, The Viper or The Octopus.
