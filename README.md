@@ -1,2 +1,2 @@
-BTG! v0.0.13 — Blooming Hell!
-Extract into C:\BTG\BTG and replace existing files. Three individual photographs and map location 11, using the reserved plot. Existing artwork and map geography preserved. Private planning register excluded.
+BTG! v0.0.14 — The Daily Cock-Up
+Extract into C:\BTG\BTG and replace existing files. Building 011 appears at map pin 12. Includes the newspaper office, newsroom and three staff portraits.
