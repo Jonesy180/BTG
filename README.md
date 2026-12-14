@@ -1,2 +1,2 @@
-BTG! v0.0.16 — Village Bank
-Extract into C:\BTG\BTG and replace existing files. Building 013 appears at map pin 14. Includes the bank exterior, banking hall and two staff portraits.
+BTG! v0.0.17 — Upper Cockup Post Office
+Extract into C:\BTG\BTG and replace existing files. Building 014 appears at map pin 15. Includes the exterior, parcel counter and two staff portraits.
