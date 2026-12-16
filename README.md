@@ -1,2 +1,2 @@
-BTG! v0.0.25 — Shelf Respect Supermarket
-Building 020; map location 21. Five approved staff. Existing map numbers preserved.
+BTG! v0.0.26 — Open All Ours
+Building 021; map location 22. Three approved staff. Existing map numbers preserved.
