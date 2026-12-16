@@ -1,2 +1,2 @@
-BTG! v0.0.26 — Open All Ours
-Building 021; map location 22. Three approved staff. Existing map numbers preserved.
+BTG! v0.0.27 — The Pill Box Pharmacy
+Building 022; map location 23. Two approved staff. Existing map numbers preserved.
