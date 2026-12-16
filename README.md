@@ -1,2 +1,2 @@
-BTG! v0.0.30 — Cod Help Us
-Building 025; map location 26. Two approved staff. Existing map numbers preserved.
+BTG! v0.0.31 — Keys to the Kingdom
+Building 026; map location 27. Two approved staff. Existing map numbers preserved.

@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='0.0.30', KEY='btg:upper-cockup:local:v1', C=window.BTG_CATALOGUE;
+const VERSION='0.0.31', KEY='btg:upper-cockup:local:v1', C=window.BTG_CATALOGUE;
 const app=document.getElementById('app');
 const routes={map:['🗺️','Town Map','Explore the illustrated town'],characters:['👥','Character Bible','Meet the residents'],businesses:['🏘️','Business Directory','Buildings, shops and workplaces'],paper:['📰','The Daily Cock-Up','Unlocked newspaper clippings'],rewards:['🎁','Special Rewards','A few surprises for another day'],history:['📜','Town History','The official record of questionable decisions'],spain:['🇪🇸','Bollocksworth','Our unfortunate Spanish twin town'],incidents:['📁','Incident Archive','Disasters and other inconveniences'],settings:['⚙️','Settings & Development','Project status and backups']};
 routes.master=['📚','Master Database','Production bible · characters and locations'];
