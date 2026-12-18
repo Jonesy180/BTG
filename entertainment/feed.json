@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "entries": [
+    {
+      "id": "qa-001",
+      "date": "2026-12-18",
+      "category": "news",
+      "title": "The Daily Cock-Up — Printing Test",
+      "summary": "A temporary test of the newspaper format. Not an official village story.",
+      "test": true,
+      "cover": {
+        "src": "art/daily-cock-up.webp",
+        "alt": "Approved exterior of The Daily Cock-Up"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "TEST EDITION — NOT CANON"
+        },
+        {
+          "type": "paragraph",
+          "text": "This is a temporary proof that newspaper articles can appear without a new app version."
+        },
+        {
+          "type": "image",
+          "src": "art/daily-cock-up.webp",
+          "alt": "Approved newspaper office exterior",
+          "caption": "Existing approved artwork, used only to verify photographs and captions."
+        },
+        {
+          "type": "quote",
+          "text": "If this is legible, the printer has done better than expected."
+        },
+        {
+          "type": "paragraph",
+          "text": "Once the second test arrives, this item should remain available in the Complete Archive."
+        }
+      ]
+    }
+  ]
+}

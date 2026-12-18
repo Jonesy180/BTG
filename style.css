@@ -7,3 +7,47 @@
 .map-scroll{height: min(62vh,650px);min-height:300px;overflow:auto;border:1px solid #9da98e;border-radius:8px;background:#e5e8d5;touch-action:pan-x pan-y;overscroll-behavior:contain}.map-scroll svg{display:block;max-width:none;max-height:none;flex:none}.map-scroll svg a:hover rect,.map-scroll svg a:focus rect{stroke:#c58c28;stroke-width:3}.map-scroll svg a{cursor:pointer}.map-scroll svg text{pointer-events:none}.map-scroll svg a text{pointer-events:auto}
 
 .map-panel{padding:10px}.map-controls{gap:6px;margin:0 0 10px}.map-controls .btn{padding:9px 11px;font-size:13px}.map-hint{margin:8px 0 0}.map-key{display:flex;flex-wrap:wrap;gap:10px 16px;margin-top:12px;font-size:13px}.map-key span{display:flex;align-items:center;gap:6px}.map-key i{width:15px;height:15px;border:1px solid #53614b;border-radius:3px}.map-number{display:grid;place-items:center;border:1px solid #486943;border-radius:50%;background:#e1f2c6;color:#203d35;width:32px;height:32px;flex:none}.map-scroll svg .map-pin:hover circle,.map-scroll svg .map-pin:focus circle{stroke:#bb7d22;stroke-width:4}.map-scroll svg .map-pin:focus{outline:none}.map-scroll svg .map-pin text{pointer-events:none}
+
+/* Independent weekly entertainment — same village palette. */
+.weekly-toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:12px 0;border-bottom:1px solid var(--line)}
+.weekly-toolbar p{margin:0;flex:1;min-width:140px}
+.weekly-toolbar .btn{padding:9px 12px;font-size:14px}
+.weekly-section{margin:24px 0 10px}
+.weekly-card{display:block;text-decoration:none;background:#fffdf7;border:1px solid var(--line);border-radius:12px;overflow:hidden;color:var(--ink);margin:12px 0}
+.weekly-card:hover{border-color:#6d8978}
+.weekly-card-body{padding:17px}
+.weekly-card h2{font-size:25px;line-height:1.15;margin:8px 0}
+.weekly-card p{margin:0 0 8px}
+.weekly-latest{border:2px solid var(--gold);box-shadow:0 2px 10px #203d3511}
+.weekly-latest h2{font-size:clamp(26px,5vw,34px)}
+.weekly-cover{display:block;width:100%;height:auto;max-height:290px;object-fit:cover}
+.weekly-meta{font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.1px;margin:4px 0 10px}
+.weekly-read{display:inline-block;color:var(--forest);font-weight:800;font-size:14px}
+.weekly-test{display:inline-block;color:#7a451a;background:#f9e3bf;border:1px solid #ebc17c;border-radius:4px;padding:4px 7px;font-size:11px;letter-spacing:.7px;font-weight:800}
+.weekly-category{min-height:142px}
+.weekly-category-count{font-size:12px;font-weight:700;color:var(--forest);margin-top:auto}
+.weekly-archive-link{display:flex;gap:12px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:12px;background:#e5eadf;margin:14px 0;text-decoration:none}
+.weekly-archive-link>span:first-child{font-size:27px}
+.weekly-archive-link>span:nth-child(2){flex:1}
+.weekly-archive-link strong,.weekly-archive-link small{display:block}
+.weekly-archive-link small{font-size:13px;color:var(--muted)}
+.weekly-archive-link b{font-size:23px}
+.weekly-filter{padding:12px 16px}.weekly-filter p{margin:0}
+.weekly-results{display:grid;gap:12px}.weekly-results .weekly-card{margin:0}
+.weekly-empty h2{font-size:24px;margin:0 0 8px}
+.weekly-empty p{margin-bottom:0}
+.weekly-article{font-size:17px;overflow-wrap:anywhere;white-space:normal}
+.weekly-article p,.weekly-article blockquote{white-space:pre-wrap}
+.weekly-article h2{font-size:26px;margin:24px 0 10px}
+.weekly-photo{display:block;width:100%;max-height:650px;object-fit:contain;background:#e8e2d0;border-radius:7px;margin:14px 0}
+.weekly-figure{margin:22px 0}.weekly-figure .weekly-photo{margin:0}
+.weekly-figure figcaption{font:italic 15px/1.45 Georgia,serif;padding:10px 0;border-bottom:1px solid var(--line)}
+.weekly-article blockquote{border-left:3px solid var(--gold);margin:18px 0;padding:12px 16px;background:#ece8dc;font:italic 20px/1.4 Georgia,serif}
+.weekly-article .weekly-direction{font-style:italic;color:var(--muted)}
+.weekly-dialogue strong{color:var(--forest)}
+.weekly-offline .btn{width:100%}.weekly-offline p{margin:10px 0 0}
+.weekly-news{border-top:4px solid var(--forest)}
+.tile[href="#entertainment"]{background:var(--forest);color:#fff;border-color:#426157}
+.tile[href="#entertainment"] strong{color:#f7e5bd}
+.tile[href="#entertainment"] small{color:#d9e2d8}
+@media(min-width:700px){.weekly-results{grid-template-columns:repeat(2,minmax(0,1fr))}.weekly-latest{display:grid;grid-template-columns:1.05fr 1fr;align-items:center}.weekly-latest .weekly-cover{height:100%;max-height:360px}.weekly-latest:not(:has(.weekly-cover)){display:block}}
