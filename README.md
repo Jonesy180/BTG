@@ -1,7 +1,7 @@
-# BTG! v0.0.39 — Upper Cockup Waterworks
+# BTG! v0.0.40 — Current Affairs Electrical
 
 ## Release
-Building 032: Upper Cockup Waterworks, reserved map pin 33 and both approved plot footprints. Four approved images from one contact sheet: pump house exterior, control room and two new profiles (Gurdeep Sandhu and Nadia Evans). Existing village data, art, map and entertainment preserved. No private continuity registers bundled.
+Building 033: Current Affairs Electrical, reserved map pin 34 and approved plot footprint. Four approved images from one contact sheet: workshop exterior, electrical workshop interior and two new profiles (Angus McKay and Demi Stokes). Existing village data, art, map and entertainment preserved. No private continuity registers bundled.
 
 Merge the ZIP contents into the BTG! repository root using VS Code. Commit and push. Once GitHub Pages deploys, use Settings → Check for Latest Update → Install Update.
 
