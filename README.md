@@ -1,7 +1,7 @@
-# BTG! v0.0.34 — Scoop! There It Is
+# BTG! v0.0.35 — The Last Reel
 
 ## Release
-Building 028: Scoop! There It Is, reserved map pin 29 and approved plot footprint. Four approved assets from one contact sheet, two approved residents (Sofia and Nico Rossi). Existing artwork, locations, map numbers and device notes retained.
+Building 029: The Last Reel, reserved map pin 30 and approved plot footprint. Four approved assets from one contact sheet, two approved residents (Marlon James and Tess Morgan). Existing artwork, locations, map numbers and device notes retained.
 
 Merge the ZIP contents into the BTG! repository root using VS Code. Commit and push. Once GitHub Pages deploys, use Settings → Check for Latest Update → Install Update.
 
