@@ -1,7 +1,7 @@
-# BTG! v0.0.38 — Raspberry Rhapsody
+# BTG! v0.0.39 — Upper Cockup Waterworks
 
 ## Release
-Building 031: Raspberry Rhapsody Dairy Works, reserved map pin 32 and both approved plot footprints. Eight approved images from one contact sheet: factory exterior, production hall, packing line, and five new profiles (Dr Kavita Menon, Douglas Kerr, Jodie Watts, Ewan Foster and Marcia Brooks). Existing hotel gallery, data, map numbers, artwork and entertainment are preserved. No private continuity registers bundled.
+Building 032: Upper Cockup Waterworks, reserved map pin 33 and both approved plot footprints. Four approved images from one contact sheet: pump house exterior, control room and two new profiles (Gurdeep Sandhu and Nadia Evans). Existing village data, art, map and entertainment preserved. No private continuity registers bundled.
 
 Merge the ZIP contents into the BTG! repository root using VS Code. Commit and push. Once GitHub Pages deploys, use Settings → Check for Latest Update → Install Update.
 
