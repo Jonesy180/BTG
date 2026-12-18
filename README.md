@@ -1,7 +1,7 @@
-# BTG! v0.0.36 — The Unsteady Arms Hotel
+# BTG! v0.0.37 — Hotel Team
 
 ## Release
-Building 030: The Unsteady Arms Hotel, reserved map pin 31 in the country-house grounds. Six approved assets from one contact sheet, three approved staff (Henrietta Blake, Farah Nasser and Finlay Hurst). Gallery supports reception and restaurant/lounge. Andy and Leonie remain the established owners; their private references and family accommodation are not bundled. The placement register reserves a large area, so no invented footprint polygon has been added. Existing artwork, locations, map numbers and device notes retained.
+Building 030: The Unsteady Arms Hotel, existing reserved map pin 31. Nine additional approved staff plus three approved guest-area images (standard bedroom, kitchen, gardens). The existing 12-member named staff roster plus Andy and Leonie as owners is linked to the same hotel; no additional map locations or buildings. All original images and records preserved apart from the expanded hotel directory entry. Private family accommodation and all private continuity plans excluded.
 
 Merge the ZIP contents into the BTG! repository root using VS Code. Commit and push. Once GitHub Pages deploys, use Settings → Check for Latest Update → Install Update.
 
