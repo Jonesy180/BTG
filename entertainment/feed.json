@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "entries": [
     {
       "id": "qa-001",
@@ -35,6 +35,48 @@
         {
           "type": "paragraph",
           "text": "Once the second test arrives, this item should remain available in the Complete Archive."
+        }
+      ]
+    },
+    {
+      "id": "qa-002",
+      "date": "2026-12-19",
+      "category": "camera",
+      "title": "Caught on Camera — Market Test",
+      "summary": "A second temporary test with a separately uploaded photo file.",
+      "test": true,
+      "cover": {
+        "src": "entertainment/assets/qa-market.webp",
+        "alt": "Approved artwork of the Sunday Market"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "TEST EDITION — NOT CANON"
+        },
+        {
+          "type": "image",
+          "src": "entertainment/assets/qa-market.webp",
+          "alt": "Approved Sunday Market artwork",
+          "caption": "New feed asset: a copy of the approved Sunday Market exterior. This caption tests the picture layout."
+        },
+        {
+          "type": "paragraph",
+          "text": "This temporary release should become the latest item while the newspaper test remains in the archive."
+        },
+        {
+          "type": "direction",
+          "text": "(An entirely fictional demonstration of the dialogue layout.)"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "Test operator",
+          "text": "Is that the new content pack?"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "Test assistant",
+          "text": "Unless the market has somehow arrived in the post."
         }
       ]
     }
