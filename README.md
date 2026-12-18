@@ -1,7 +1,7 @@
-# BTG! v0.0.35 — The Last Reel
+# BTG! v0.0.36 — The Unsteady Arms Hotel
 
 ## Release
-Building 029: The Last Reel, reserved map pin 30 and approved plot footprint. Four approved assets from one contact sheet, two approved residents (Marlon James and Tess Morgan). Existing artwork, locations, map numbers and device notes retained.
+Building 030: The Unsteady Arms Hotel, reserved map pin 31 in the country-house grounds. Six approved assets from one contact sheet, three approved staff (Henrietta Blake, Farah Nasser and Finlay Hurst). Gallery supports reception and restaurant/lounge. Andy and Leonie remain the established owners; their private references and family accommodation are not bundled. The placement register reserves a large area, so no invented footprint polygon has been added. Existing artwork, locations, map numbers and device notes retained.
 
 Merge the ZIP contents into the BTG! repository root using VS Code. Commit and push. Once GitHub Pages deploys, use Settings → Check for Latest Update → Install Update.
 
