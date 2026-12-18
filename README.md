@@ -1,7 +1,7 @@
-# BTG! v0.0.37 — Hotel Team
+# BTG! v0.0.38 — Raspberry Rhapsody
 
 ## Release
-Building 030: The Unsteady Arms Hotel, existing reserved map pin 31. Nine additional approved staff plus three approved guest-area images (standard bedroom, kitchen, gardens). The existing 12-member named staff roster plus Andy and Leonie as owners is linked to the same hotel; no additional map locations or buildings. All original images and records preserved apart from the expanded hotel directory entry. Private family accommodation and all private continuity plans excluded.
+Building 031: Raspberry Rhapsody Dairy Works, reserved map pin 32 and both approved plot footprints. Eight approved images from one contact sheet: factory exterior, production hall, packing line, and five new profiles (Dr Kavita Menon, Douglas Kerr, Jodie Watts, Ewan Foster and Marcia Brooks). Existing hotel gallery, data, map numbers, artwork and entertainment are preserved. No private continuity registers bundled.
 
 Merge the ZIP contents into the BTG! repository root using VS Code. Commit and push. Once GitHub Pages deploys, use Settings → Check for Latest Update → Install Update.
 
