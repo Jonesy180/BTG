@@ -25,5 +25,5 @@ Never upload private population/continuity registers, spoiler assets, unapproved
 ## v0.0.44 cumulative artwork review build
 197 approved profiles; 54 directory locations. BTG2 group artwork retained as shared images where individual crops were not verified. BTG4 final indexed panels only. Phone/browser acceptance pending. No private register bundled.
 
-## v0.0.47 — Village Green Review
+## v0.0.48 — Village Green Review
 Links Wilfred and Tuppence to location 001, completes public profiles and records shared council maintenance. Existing portraits and map retained.
