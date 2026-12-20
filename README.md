@@ -27,3 +27,6 @@ Never upload private population/continuity registers, spoiler assets, unapproved
 
 ## v0.0.49 — Village Green Review
 Links Wilfred and Tuppence to location 001, completes public profiles and records shared council maintenance. Existing portraits and map retained.
+
+## v0.0.50 — Greasy Gasket Review
+Three approved profiles added; original café artwork retained. Dashboard tiles reordered.
