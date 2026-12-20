@@ -30,3 +30,6 @@ Links Wilfred and Tuppence to location 001, completes public profiles and record
 
 ## v0.0.50 — Greasy Gasket Review
 Three approved profiles added; original café artwork retained. Dashboard tiles reordered.
+
+## v0.0.51 — For Goodness Bakes Review
+One new public profile and two existing regulars linked; three approved replacement/new portraits.
