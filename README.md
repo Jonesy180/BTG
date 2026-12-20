@@ -20,3 +20,7 @@ The content producer maintains a complete feed, not a one-item replacement. Once
 - Offline: the app stores the last valid feed on the device when possible, and the service worker caches loaded images. The Save release for offline reading button explicitly caches the selected release’s images. The browser can clear site data or evict caches, so GitHub remains the permanent source of truth.
 
 Never upload private population/continuity registers, spoiler assets, unapproved stories, or confidential information to GitHub Pages.
+
+
+## v0.0.41 cumulative artwork review build
+197 approved profiles; 54 directory locations. BTG2 group artwork retained as shared images where individual crops were not verified. BTG4 final indexed panels only. Phone/browser acceptance pending. No private register bundled.
