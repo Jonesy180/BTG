@@ -22,5 +22,5 @@ The content producer maintains a complete feed, not a one-item replacement. Once
 Never upload private population/continuity registers, spoiler assets, unapproved stories, or confidential information to GitHub Pages.
 
 
-## v0.0.41 cumulative artwork review build
+## v0.0.42 cumulative artwork review build
 197 approved profiles; 54 directory locations. BTG2 group artwork retained as shared images where individual crops were not verified. BTG4 final indexed panels only. Phone/browser acceptance pending. No private register bundled.
