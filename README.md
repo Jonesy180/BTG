@@ -62,3 +62,6 @@ Added Marion Sutherland, Paul Wilkins and Ian McLeod using approved portraits. E
 
 ## v0.0.62 — Village Church Review
 Church staffing, two approved portraits, shared workplaces retained.
+
+## v0.0.63
+Import JSON editions from Life in Upper Cockup. Imports are stored separately from the remote feed; duplicate IDs are skipped. Back up imports before clearing browser data or changing devices. Text-only editions recommended.

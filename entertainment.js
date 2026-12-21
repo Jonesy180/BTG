@@ -3,6 +3,7 @@
 window.BTG_ENTERTAINMENT=(()=>{
   const FEED='entertainment/feed.json';
   const KEY='btg:upper-cockup:entertainment:v1';
+  const IMPORT_KEY='btg:upper-cockup:imported-editions:v1';
   const CATEGORIES={
     news:{icon:'📰',title:'The Daily Cock-Up',desc:'Village news and newspaper clippings'},
     story:{icon:'📖',title:'Village Stories',desc:'Stories, comedy episodes and continuing adventures'},
@@ -33,11 +34,27 @@ window.BTG_ENTERTAINMENT=(()=>{
   }
   let current=null,loading=null,checked=false,notice='',archiveQuery='';
   try{const raw=localStorage.getItem(KEY);if(raw)current=validate(JSON.parse(raw));}catch(e){}
-  const entries=()=>current?.entries||[];
+  let imported=[];
+  try{const raw=localStorage.getItem(IMPORT_KEY);if(raw)imported=validate(JSON.parse(raw)).entries;}catch(e){notice='Saved imports could not be read.';}
+  const entries=()=>[...new Map([...(current?.entries||[]),...imported].map(e=>[e.id,e])).values()].sort((a,b)=>b.date.localeCompare(a.date)||b.id.localeCompare(a.id));
+  async function importEdition(file){
+    if(!file||file.size>2000000)throw Error('Choose a BTG edition JSON file under 2 MB.');
+    const data=validate(JSON.parse(await file.text()));
+    if(!data.entries.length)throw Error('This edition is empty.');
+    const known=new Set(entries().map(e=>e.id));
+    const fresh=data.entries.filter(e=>!known.has(e.id));
+    const next=validate({schema:1,revision:1,entries:[...imported,...fresh]}).entries;
+    localStorage.setItem(IMPORT_KEY,JSON.stringify({schema:1,revision:1,entries:next}));
+    imported=next;countHome();return fresh.length;
+  }
+  function exportImports(){
+    const url=URL.createObjectURL(new Blob([JSON.stringify({schema:1,revision:1,entries:imported})],{type:'application/json'}));
+    const a=document.createElement('a');a.href=url;a.download='BTG-editions-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),10000);
+  }
   const date=s=>new Date(s+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
   function countHome(){
     const el=document.getElementById('entertainmentCount');
-    if(el)el.textContent=current?String(entries().length):'—';
+    if(el)el.textContent=current||imported.length?String(entries().length):'—';
   }
   async function refresh(){
     if(loading)return loading;
@@ -75,6 +92,7 @@ window.BTG_ENTERTAINMENT=(()=>{
   function hub(){
     const latest=entries()[0];
     return header('Life in Upper Cockup','The village in all its questionable glory.')+status()+
+      '<section class="panel"><button class="btn" id="weeklyImport">Import Latest Edition</button> <button class="btn alt" id="weeklyBackup">Back up imported editions</button><input type="file" id="weeklyFile" accept=".json,application/json" hidden><p class="muted" id="weeklyImportStatus" role="status">Choose a downloaded BTG edition. Imports stay on this device.</p></section>'+
       '<p class="sectionlabel weekly-section">Latest release</p>'+(latest?entryCard(latest,true):noContent(checked?'Nothing published yet':'Checking for the latest release'))+
       '<p class="sectionlabel weekly-section">Browse entertainment</p><nav class="tiles" aria-label="Entertainment categories">'+cats()+'</nav>'+
       '<a class="weekly-archive-link" href="'+listURL()+'"><span aria-hidden="true">📚</span><span><strong>Complete Archive</strong><small>Search all '+entries().length+' releases</small></span><b aria-hidden="true">›</b></a>';
@@ -118,7 +136,7 @@ window.BTG_ENTERTAINMENT=(()=>{
       const cache=await caches.open(cacheName);
       // Save a validated feed, plus every picture used by this release.
       const paths=[...new Set([e.cover?.src,...e.blocks.filter(b=>b.type==='image').map(b=>b.src)].filter(Boolean))];
-      const data=JSON.stringify(current);
+      const data=JSON.stringify({schema:1,revision:current?.revision||1,entries:entries()});
       if(!data)throw Error('Release unavailable.');
       await cache.put(new URL(FEED,base),new Response(data,{headers:{'Content-Type':'application/json'}}));
       for(const path of paths){
@@ -139,6 +157,10 @@ window.BTG_ENTERTAINMENT=(()=>{
     const entry=detailRoute?entries().find(e=>e.id===k.split('/')[2]):null;
     app.innerHTML=detailRoute?detail(entry):category?archive(category):hub();
     document.title=(entry?.title||(category==='all'?'Complete Archive':CATEGORIES[category]?.title)||'Life in Upper Cockup')+' | BTG!';
+    const picker=document.getElementById('weeklyFile');
+    const importButton=document.getElementById('weeklyImport');
+    if(picker&&importButton){importButton.onclick=()=>picker.click();picker.onchange=async()=>{if(!picker.files.length)return;importButton.disabled=true;try{const n=await importEdition(picker.files[0]);if(route()===k){draw(app,k);document.getElementById('weeklyImportStatus').textContent=n?n+' edition(s) imported.':'Already imported — no duplicates added.';}}catch(e){const out=document.getElementById('weeklyImportStatus');if(out)out.textContent='Import failed: '+e.message;}finally{importButton.disabled=false;picker.value='';}};}
+    const backup=document.getElementById('weeklyBackup');if(backup)backup.onclick=exportImports;
     const check=document.getElementById('weeklyRefresh');
     if(check)check.onclick=async()=>{check.disabled=true;document.getElementById('weeklyStatus').textContent='Checking for releases…';await refresh();if(route()===k){const active=document.activeElement;draw(app,k);if(active===check)document.getElementById('weeklyRefresh')?.focus();}};
     const input=document.getElementById('weeklySearch');
@@ -155,5 +177,5 @@ window.BTG_ENTERTAINMENT=(()=>{
       else {const el=document.getElementById('weeklyStatus');if(el)el.textContent=notice;if(!current&&k==='entertainment')draw(app,k);else if(!current&&document.getElementById('weeklyResults'))archiveResults(k.split('/')[1]);}
     });
   }
-  return {isRoute,render,refresh,countHome,validate};
+  return {isRoute,render,refresh,countHome,validate,importEdition};
 })();
