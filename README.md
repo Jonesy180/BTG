@@ -59,3 +59,6 @@ Three approved staff portraits added; original bank artwork retained. No dedicat
 
 ## v0.0.61 — Post Office Review
 Added Marion Sutherland, Paul Wilkins and Ian McLeod using approved portraits. Existing artwork retained.
+
+## v0.0.62 — Village Church Review
+Church staffing, two approved portraits, shared workplaces retained.
