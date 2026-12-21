@@ -53,3 +53,6 @@ Daily Cock-Up review: three approved portraits; distribution contract; unnamed p
 
 ## Cock-Up FM review
 Four approved new presenter portraits; existing staff and artwork retained. New presenters are Upper Cockup residents with addresses pending. Advertising/admin casting pending.
+
+## v0.0.60 — Village Bank Review
+Three approved staff portraits added; original bank artwork retained. No dedicated regulars.
