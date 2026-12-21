@@ -33,3 +33,6 @@ Three approved profiles added; original café artwork retained. Dashboard tiles 
 
 ## v0.0.51 — For Goodness Bakes Review
 One new public profile and two existing regulars linked; three approved replacement/new portraits.
+
+## v0.0.52 — Veterinary Review
+Added Tom Carter and Jen Boyle; retained existing staff artwork. Updated surgery description. Interior signage artwork still pending.
