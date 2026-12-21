@@ -37,5 +37,5 @@ One new public profile and two existing regulars linked; three approved replacem
 ## v0.0.52 — Veterinary Review
 Added Tom Carter and Jen Boyle; retained existing staff artwork. Updated surgery description. Interior signage artwork still pending.
 
-## v0.0.53 — Wrong Turn Inn Review
+## v0.0.54 — Library Review
 Added Simon and linked Otis, Neville and Norman using existing portraits. Simon age and primary occupation unspecified.
