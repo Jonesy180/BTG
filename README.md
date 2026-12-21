@@ -40,11 +40,13 @@ Added Tom Carter and Jen Boyle; retained existing staff artwork. Updated surgery
 ## v0.0.54 — Library Review
 Added Simon and linked Otis, Neville and Norman using existing portraits. Simon age and primary occupation unspecified.
 
-## v0.0.57 — Fixed-ish Home Repairs Review
+## v0.0.58 — Fixed-ish Home Repairs Review
 Added Martin Bennett and Rhian Lewis using approved portraits and existing population IDs.
 
-## v0.0.57 — Blooming Hell! review
+## v0.0.58 — Blooming Hell! review
 Gail Pell and Anjali Choudhury added to florist staff; existing portraits and café link retained.
 
-## v0.0.57 — Mavis shop review
+## v0.0.58 — Mavis shop review
 Two approved staff portraits, two existing regulars and supplier arrangements.
+
+Daily Cock-Up review: three approved portraits; distribution contract; unnamed production staff. Corey reserved for future newsagent paper round.
