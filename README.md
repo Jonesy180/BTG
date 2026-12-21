@@ -39,3 +39,6 @@ Added Tom Carter and Jen Boyle; retained existing staff artwork. Updated surgery
 
 ## v0.0.54 — Library Review
 Added Simon and linked Otis, Neville and Norman using existing portraits. Simon age and primary occupation unspecified.
+
+## v0.0.55 — Fixed-ish Home Repairs Review
+Added Martin Bennett and Rhian Lewis using approved portraits and existing population IDs.
