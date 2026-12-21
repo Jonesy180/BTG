@@ -56,3 +56,6 @@ Four approved new presenter portraits; existing staff and artwork retained. New 
 
 ## v0.0.60 — Village Bank Review
 Three approved staff portraits added; original bank artwork retained. No dedicated regulars.
+
+## v0.0.61 — Post Office Review
+Added Marion Sutherland, Paul Wilkins and Ian McLeod using approved portraits. Existing artwork retained.
