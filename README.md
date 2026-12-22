@@ -68,3 +68,6 @@ Import JSON editions from Life in Upper Cockup. Imports are stored separately fr
 
 ## v0.0.64
 Hiss & Ride staffing review: three approved portraits; original Vinnie and location art retained. Entertainment importer unchanged.
+
+## v0.0.65
+Location 018: five approved bus depot staff added; existing Gordon and building art retained.
